@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Game Maker Studio</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px;
+            border-radius: 15px;
+            background: rgba(0, 0, 0, 0.4);
+            box-shadow: 0 0 30px rgba(0,0,0,0.6);
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background-color: #00c6ff;
+            color: black;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #00aaff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Game Maker Studio</h1>
+        <p>Create. Build. Play.</p>
+        <button onclick="startGame()">Start</button>
+    </div>
+
+    <script>
+        function startGame() {
+            alert("Game Maker Studio Loaded!");
+        }
+    </script>
+</body>
+</html>
